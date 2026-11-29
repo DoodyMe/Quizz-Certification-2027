@@ -3687,6 +3687,54 @@ with col_head2:
         st.rerun()
 
 st.markdown("<h2 style='color:#0f766e; margin-top:15px;'>🗃️ Tableau de bord des Révisions</h2>", unsafe_allow_html=True)
+        
+# --- Calcul de la session en cours / prochaine session non validée ---
+_notes_bandeau = charger_notes_utilisateur(st.session_state.user_pseudo)
+_semaines_validees_bandeau = [str(item.get("Semaine_ID")) for item in _notes_bandeau]
+_sessions_ouvertes_bandeau = sorted(
+    [s for s in SESSIONS if obtenir_statut_session(s) in ["Actuelle", "Passee"] or s["id"] == 0],
+    key=lambda x: x["id"]
+)
+_session_cible_bandeau = next(
+    (s for s in _sessions_ouvertes_bandeau if str(s["id"]) not in _semaines_validees_bandeau),
+    _sessions_ouvertes_bandeau[-1] if _sessions_ouvertes_bandeau else None
+)
+
+aujourd_hui = datetime.date.today()
+
+# 1. Repérer la vraie semaine du calendrier selon la date du jour
+semaine_calendaire = None
+for s in SESSIONS:
+    if s["date_debut"] <= aujourd_hui <= s["date_fin"]:
+        semaine_calendaire = s
+        break
+
+if semaine_calendaire is None and SESSIONS:
+    if aujourd_hui < SESSIONS[0]["date_debut"]:
+        semaine_calendaire = SESSIONS[0]
+    elif aujourd_hui > SESSIONS[-1]["date_fin"]:
+        semaine_calendaire = SESSIONS[-1]
+
+# 2. Afficher le bandeau permanent d'orientation et de retard
+if semaine_calendaire and _session_cible_bandeau:
+    id_reelle = semaine_calendaire["id"]
+    id_utilisateur = _session_cible_bandeau["id"]
+    retard = id_reelle - id_utilisateur
+
+    if retard > 0:
+        pluriel = "s" if retard > 1 else ""
+        st.warning(
+            f"📅 **Nous sommes actuellement en Semaine {id_reelle}** (*{semaine_calendaire['titre']}*).\n\n"
+            f"⏳ Vous êtes actuellement sur la **Semaine {id_utilisateur}** : "
+            f"il vous reste **{retard} semaine{pluriel}** à rattraper pour être à jour.\n\n"
+            f"ℹ️ *Astuce : si vous terminez cette semaine et que la suivante ne s'affiche pas "
+            f"automatiquement, déconnectez-vous puis reconnectez-vous.*"
+        )
+    else:
+        st.info(
+            f"📅 **Nous sommes actuellement en Semaine {id_reelle}** (*{semaine_calendaire['titre']}*). "
+            f"Vous êtes à jour ! ✅"
+        )
 
 tab_actuel, tab_progression, tab_historique, tab_avenir, tab_podium = st.tabs([
     "🤔❓ Semaine Actuelle", 
