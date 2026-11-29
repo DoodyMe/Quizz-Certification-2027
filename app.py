@@ -2964,15 +2964,519 @@ SESSIONS = [
             }
         }
     },
-        {
+            {
         "id": 6,
         "titre": "Semaine 6 - Qualité de Vie au Travail, Prévention des Violences & Culture d'Évaluation",
         "date_debut": datetime.date(2026, 11, 30),
         "date_fin": datetime.date(2026, 12, 6),
-        "tronc_commun": [],
-        "metiers": {},
-        "fiches_reflexes": {}
+        "tronc_commun": [
+            {
+                "q": "1. [Tronc Commun] En pleine soirée d'afflux aux urgences, un accompagnant hausse le ton et insulte l'équipe devant la salle d'attente. Quelle démarche correspond le mieux aux attendus HAS de prévention des violences et de sécurité des équipes ?",
+                "options": [
+                    "Garder le calme, poser un cadre clair avec un binôme, mettre l'agent ciblé à l'abri si besoin et tracer l'incident via le circuit de signalement des violences",
+                    "Reprendre immédiatement l'ascendant et demander à l'accompagnant de quitter l'hôpital sur-le-champ, puis tracer l'incident via le circuit de signalement des violences",
+                    "Laisser passer tant qu'il n'y a pas de coup porté afin de ne pas alourdir les déclarations en période de tension"
+                ],
+                "rep": "Garder le calme, poser un cadre clair avec un binôme, mettre l'agent ciblé à l'abri si besoin et tracer l'incident via le circuit de signalement des violences"
+            },
+            {
+                "q": "2. [Tronc Commun] Lorsqu'un signalement de comportement sexiste ou d'atteinte physique est porté à connaissance dans l'équipe, quel intérêt présente la mise à distance rapide / l'organisation d'une séparation encadrée ?",
+                "options": [
+                    "Clore immédiatement le dossier sans procédure ni trace écrite dès que les personnes ne se croisent plus",
+                    "Protéger la personne qui signale, prévenir l'escalade ou les représailles et permettre un traitement impartial et tracé des faits",
+                    "Laisser l'équipe gérer la séparation uniquement entre collègues par arrangements informels sans informer l'encadrement"
+                ],
+                "rep": "Protéger la personne qui signale, prévenir l'escalade ou les représailles et permettre un traitement impartial et tracé des faits"
+            },
+            {
+                "q": "3. [Tronc Commun] Lors d'une analyse collective (CREX ou RMM) après un événement indésirable survenu dans un contexte de forte charge, quelle posture incarne la « culture juste » ?",
+                "options": [
+                    "Identifier en priorité l'agent dont la décision a déclenché la chaîne afin de voir si l'erreur est humaine ou nécessite un CREX",
+                    "Clore l'analyse dès que le patient est stabilisé si aucun dommage grave durable n'est retenu",
+                    "Examiner les facteurs organisationnels, humains et matériels tout en distinguant l'erreur système de la faute délibérée"
+                ],
+                "rep": "Examiner les facteurs organisationnels, humains et matériels tout en distinguant l'erreur système de la faute délibérée"
+            },
+            {
+                "q": "4. [Tronc Commun] Comment une équipe d'urgences utilise-t-elle un indicateur d'évaluation (délais, déclarations, conformité) dans une démarche HAS vivante ?",
+                "options": [
+                    "Comme un repère partagé pour analyser les écarts avec le contexte de terrain et ajuster l'organisation des pratiques",
+                    "Comme un score individuel de performance comparé entre secteurs ou entre professionnels",
+                    "Comme un tableau figé renseigné uniquement à l'approche de la visite de certification"
+                ],
+                "rep": "Comme un repère partagé pour analyser les écarts avec le contexte de terrain et ajuster l'organisation des pratiques"
+            },
+            {
+                "q": "5. [Tronc Commun] Après un épisode de violence subi par un membre de l'équipe, quelle suite protège le mieux la santé au travail au sens de la HAS ?",
+                "options": [
+                    "Un soutien immédiat, une traçabilité de l'événement et une orientation facilitée vers la médecine du travail / dispositifs d'accompagnement",
+                    "Une rotation immédiate sur un poste isolé",
+                    "Un entretien avec l'agent pour désamorcer les potentielles angoisses liées à l'agression suffit"
+                ],
+                "rep": "Un soutien immédiat, une traçabilité de l'événement et une orientation facilitée vers la médecine du travail / dispositifs d'accompagnement"
+            }
+        ],
+        "metiers": {
+            "IDE": [
+                {
+                    "q": "6. [IDE] Dans votre zone de box de Long, un patient sous l'emprise d'alcool ou de toxiques devient menaçant verbalement lors d'un soin. Quelle option respecte à la fois la sécurité et l'éthique de soins ?",
+                    "options": [
+                        "Maintenir le soin à tout prix en force pour achever le geste technique avant que le patient ne se dégrade potentiellement",
+                        "Interrompre le geste, appeler du renfort/sécurité, tracer l'incident et réévaluer la situation avec le médecin",
+                        "Poser une contention physique ou médicamenteuse pour permettre le soin"
+                    ],
+                    "rep": "Interrompre le geste, appeler du renfort/sécurité, tracer l'incident et réévaluer la situation avec le médecin"
+                },
+                {
+                    "q": "7. [IDE] Un patient agité et confus nécessite une mesure restrictive de liberté. Quelle exigence HAS encadre la pratique infirmière autour de cette mesure ?",
+                    "options": [
+                        "Maintenir la mesure jusqu'à la fin de la garde par précaution dès lors qu'elle a été posée une première fois",
+                        "En faire la mention orale à l'équipe suivante sans traçabilité dédiée dans le dossier",
+                        "Vérifier l'existence d'une prescription médicale motivée, assurer la surveillance rapprochée et tracer la réévaluation selon le protocole"
+                    ],
+                    "rep": "Vérifier l'existence d'une prescription médicale motivée, assurer la surveillance rapprochée et tracer la réévaluation selon le protocole"
+                },
+                {
+                    "q": "8. [IDE] Une jeune collègue vous confie à voix basse des remarques répétées à connotation sexuelle tenues par un intervenant dans le service. Que faites-vous ?",
+                    "options": [
+                        "Accueillir la parole sans minimiser, aider à sécuriser la situation et orienter vers les canaux/référents dédiés et l'encadrement",
+                        "Lui conseiller de ne pas réagir pour ne pas se faire remarquer pendant son stage ou sa période d'essai",
+                        "Confronter directement la personne mise en cause pour avoir sa version puis rapporter les deux côtés de l'histoire à l'encadrement"
+                    ],
+                    "rep": "Accueillir la parole sans minimiser, aider à sécuriser la situation et orienter vers les canaux/référents dédiés et l'encadrement"
+                },
+                {
+                    "q": "9. [IDE] En période de saturation de zone, quel réflexe aide l'IDE à maintenir la sécurité des soins sans s'épuiser ?",
+                    "options": [
+                        "Alléger la traçabilité des surveillances pour gagner du temps et compléter après la relève, une fois en dehors des soins",
+                        "Signaler la surcharge au binôme/médecin/cadre pour reprioriser les actes critiques et préserver les barrières de sécurité",
+                        "Enchaîner sans pause pour « tenir coûte que coûte » par peur des remarques des collègues"
+                    ],
+                    "rep": "Signaler la surcharge au binôme/médecin/cadre pour reprioriser les actes critiques et préserver les barrières de sécurité"
+                },
+                {
+                    "q": "10. [IDE] Lors d'un audit ou d'une évaluation des pratiques sur la douleur ou l'identitovigilance dans votre zone, quelle attitude favorise l'amélioration continue ?",
+                    "options": [
+                        "Lire les résultats avec l'équipe pour repérer les points de friction concrets de la zone et ajuster l'organisation quotidienne",
+                        "Considérer l'audit comme une simple formalité administrative déconnectée du travail réel",
+                        "Corriger uniquement les dossiers de la journée où l'audit a lieu"
+                    ],
+                    "rep": "Lire les résultats avec l'équipe pour repérer les points de friction concrets de la zone et ajuster l'organisation quotidienne"
+                }
+            ],
+            "Medecin": [
+                {
+                    "q": "6. [Medecin] Sur vos 2 zones du Long, un patient en agitation aiguë nécessite une contention ou une sédation adaptée. Quelle est la règle médicale attendue par la HAS ?",
+                    "options": [
+                        "Évaluer les causes médicales réversibles (hypoxie, hypoglycémie, confusion, douleur), formaliser une prescription écrite et datée, et organiser la réévaluation",
+                        "Prescrire une contention physique dès l'admission pour éviter toute récidive d'agitation ou risque de chute, et ajouter une contention chimique",
+                        "Laisser l'équipe soignante décider de la mise sous contention et régulariser si la contention devient en effet nécessaire"
+                    ],
+                    "rep": "Évaluer les causes médicales réversibles (hypoxie, hypoglycémie, confusion, douleur), formaliser une prescription écrite et datée, et organiser la réévaluation"
+                },
+                {
+                    "q": "7. [Medecin] Lors d'une prise à partie verbale ou d'une menace envers un médecin ou un interne aux urgences, quelle conduite est la plus pertinente ?",
+                    "options": [
+                        "Poursuivre seul l'entretien en box fermé pour désamorcer la situation au calme et ne rien déclarer",
+                        "Considérer l'insulte comme une composante normale du métier d'urgentiste ne justifiant pas de déclaration : on a l'habitude à force",
+                        "Ne pas entrer dans l'escalade, sécuriser la zone avec l'équipe, soutenir le collègue visé et déclarer l'événement"
+                    ],
+                    "rep": "Ne pas entrer dans l'escalade, sécuriser la zone avec l'équipe, soutenir le collègue visé et déclarer l'événement"
+                },
+                {
+                    "q": "8. [Medecin] En RMM ou CREX suite à une prise en charge difficile marquée par la violence ou la tension des flux, quel apport du médecin est clé ?",
+                    "options": [
+                        "Amener des éléments pour une analyse objective des étapes cliniques et organisationnelles nécessaires au cas étudié afin de faire émerger des mesures concrètes",
+                        "Justifier la décision médicale prise afin de protéger son/sa collègue ou se justifier, et ainsi permettre la préparation de la possible réclamation à venir ensuite",
+                        "Avoir une attitude critique de la prise en charge médicale pour permettre la tenue de mesures disciplinaires par la suite"
+                    ],
+                    "rep": "Amener des éléments pour une analyse objective des étapes cliniques et organisationnelles nécessaires au cas étudié afin de faire émerger des mesures concrètes"
+                },
+                {
+                    "q": "9. [Medecin] Face à une surcharge prolongée des 2 zones du Long, quel comportement médical soutient la qualité de vie au travail (QVCT) de l'équipe ?",
+                    "options": [
+                        "Faire les prescriptions sans changer quoi que ce soit : les équipes hiérarchisent d'elles-mêmes",
+                        "Faire des points oraux courts et réguliers avec l'IDE et l'AS pour hiérarchiser les urgences et alerter sur les tensions de flux",
+                        "Accélérer la vitesse de montée des patients hospitalisés dans les services : les équipes là-bas feront ce que notre équipe n'a pas le temps de faire présentement"
+                    ],
+                    "rep": "Faire des points oraux courts et réguliers avec l'IDE et l'AS pour hiérarchiser les urgences et alerter sur les tensions de flux"
+                },
+                {
+                    "q": "10. [Medecin] Lorsqu'un indicateur de qualité (par exemple sur les lettres de liaison ou la réévaluation) montre un écart dans le service, quelle démarche est la plus constructive ?",
+                    "options": [
+                        "Attribuer l'écart au manque d'attention individuelle des prescripteurs et leur en parler directement",
+                        "Accepter les variations individuelles et ne rien dire",
+                        "Croiser l'indicateur avec les contraintes réelles de poste pour identifier un levier d'organisation simple et mesurable"
+                    ],
+                    "rep": "Croiser l'indicateur avec les contraintes réelles de poste pour identifier un levier d'organisation simple et mesurable"
+                }
+            ],
+            "AS": [
+                {
+                    "q": "6. [AS] En zone de soins, un patient ou un accompagnant devient agressif lors d'une aide à la toilette ou d'un change. Quelle est la conduite la plus sûre ?",
+                    "options": [
+                        "Insister physiquement pour terminer le soin d'hygiène immédiatement malgré l'hostilité",
+                        "Reculer vers une position sûre, préserver l'intimité du patient, appeler du renfort/IDE et signaler l'événement",
+                        "Répliquer sur le même ton pour montrer qu'on ne se laisse pas intimider"
+                    ],
+                    "rep": "Reculer vers une position sûre, préserver l'intimité du patient, appeler du renfort/IDE et signaler l'événement"
+                },
+                {
+                    "q": "7. [AS] Qu'est-ce qui protège le mieux l'AS face aux troubles musculo-squelettiques et à la fatigue physique lors des mobilisations de patients agités ou opposants ?",
+                    "options": [
+                        "Ne pas forcer seul sur une mobilisation difficile, utiliser les aides techniques adaptées s'il y en a et coordonner le geste avec l'équipe",
+                        "Prendre des médicaments quand les douleurs commencent à se faire sentir, pour éviter d'aggraver les choses",
+                        "Compter sur la force physique pour maintenir un patient qui ne peut pas aider"
+                    ],
+                    "rep": "Ne pas forcer seul sur une mobilisation difficile, utiliser les aides techniques adaptées s'il y en a et coordonner le geste avec l'équipe"
+                },
+                {
+                    "q": "8. [AS] Si un collègue ou un intervenant tient des propos sexistes ou déplacés à votre encontre ou envers un autre agent, quelle démarche est conforme à l'esprit HAS 2027 ?",
+                    "options": [
+                        "Accepter ces propos comme de « simples blagues de service » pour éviter les tensions",
+                        "Régler l'affaire par des piques en retour lors des pauses",
+                        "Signaler les faits via l'encadrement et rechercher du soutien, sans avoir à porter ce poids dans le silence"
+                    ],
+                    "rep": "Signaler les faits via l'encadrement et rechercher du soutien, sans avoir à porter ce poids dans le silence"
+                },
+                {
+                    "q": "9. [AS] Lors d'une surveillance d'un patient agité ou confus en box, quel signal l'AS doit-il remonter en priorité à l'IDE ?",
+                    "options": [
+                        "Tout changement d'état (douleur, agitation croissante, risque de chute ou de fugue) afin d'ajuster la surveillance",
+                        "Les demandes de boisson et nourriture, ainsi que les exonérations. Le reste est la surveillance de l'IDE",
+                        "Rien tant que le patient n'a pas chuté ou arraché un dispositif"
+                    ],
+                    "rep": "Tout changement d'état (douleur, agitation croissante, risque de chute ou de fugue) afin d'ajuster la surveillance"
+                },
+                {
+                    "q": "10. [AS] Comment l'AS contribue-t-elle concrètement à une démarche d'évaluation et d'amélioration continue dans sa zone ?",
+                    "options": [
+                        "En s'abstenant de signaler les dysfonctionnements matériels ou organisationnels mineurs, mais seulement les majeurs, afin de ne pas surcharger l'IDE",
+                        "En partageant les difficultés de terrain observées (mineures et majeures) et en participant aux retours d'expérience et déclarations d'incidents",
+                        "En appliquant les consignes uniquement lorsqu'un audit HAS est annoncé"
+                    ],
+                    "rep": "En partageant les difficultés de terrain observées (mineures et majeures) et en participant aux retours d'expérience et déclarations d'incidents"
+                }
+            ],
+            "ARM (Assistant/e de Régulation Médicale)": [
+                {
+                    "q": "6. [ARM] Au téléphone, un appelant invective l'ARM, menace ou multiplie les appels malveillants/agressifs. Quelle conduite protège l'ARM et maintient la sécurité de la régulation ?",
+                    "options": [
+                        "Entrer dans l'argumentation pour faire entendre raison à l'appelant",
+                        "Maintenir un cadre professionnel ferme, activer les procédures de gestion des appels agressifs/malveillants, passer le relais si besoin, et tracer",
+                        "Raccrocher sans trace ni information au régulateur ou à l'encadrement"
+                    ],
+                    "rep": "Maintenir un cadre professionnel ferme, activer les procédures de gestion des appels agressifs/malveillants, passer le relais si besoin, et tracer"
+                },
+                {
+                    "q": "7. [ARM] En période d'afflux d'appels générant une forte pression mentale en salle de régulation, quel réflexe de Qualité de Vie et des Conditions de Travail (QVCT) limite les erreurs d'aiguillage ?",
+                    "options": [
+                        "Enchaîner sans interruption ni point de situation même en cas de saturation manifeste : il faut gérer ce flux et serrer les dents !",
+                        "Accélérer la qualification des appels au détriment de la vérification des éléments clés : l'OSNP, le MRL ou le MRU pourront compléter",
+                        "Signaler la saturation des lignes/flux, prendre des micro-pauses structurées et organisées et sécuriser les transmissions avec le MRU"
+                    ],
+                    "rep": "Signaler la saturation des lignes/flux, prendre des micro-pauses structurées et organisées et sécuriser les transmissions avec le MRU"
+                },
+                {
+                    "q": "8. [ARM] Après un appel particulièrement éprouvant (agression verbale grave, violence domestique, détresse majeure), quelle pratique favorise la santé au travail ?",
+                    "options": [
+                        "Faire un court débriefing avec l'équipe/le MRU ou l'encadrement et solliciter les dispositifs de soutien si le retentissement persiste",
+                        "Passer immédiatement à l'appel suivant comme si rien ne s'était passé",
+                        "Garder l'impact émotionnel sous silence pour ne pas paraître vulnérable, on doit se faire à tout ça avec le temps"
+                    ],
+                    "rep": "Faire un court débriefing avec l'équipe/le MRU ou l'encadrement et solliciter les dispositifs de soutien si le retentissement persiste"
+                },
+                {
+                    "q": "9. [ARM] Si un collègue ou un intervenant adopte en salle de régulation des comportements sexistes ou humiliants, quelle attitude est attendue ?",
+                    "options": [
+                        "Considérer que la pression du 15 explique et excuse tout type de propos déplacé",
+                        "Utiliser les voies de signalement confidentielles et l'accompagnement prévus par l'établissement sans banaliser",
+                        "Régler le différend uniquement par des remarques ironiques entre postes"
+                    ],
+                    "rep": "Utiliser les voies de signalement confidentielles et l'accompagnement prévus par l'établissement sans banaliser"
+                },
+                {
+                    "q": "10. [ARM] Comment l'exploitation des retours d'expérience (CREX) en régulation devrait-elle aider à faire progresser l'équipe ?",
+                    "options": [
+                        "En analysant collectivement les situations sensibles pour fiabiliser les pratiques sans stigmatisation",
+                        "En permettant d'identifier le fautif lors de chaque délai ou tension d'appel, afin de lui faire un rappel à l'ordre individuel",
+                        "En limitant les CREX aux seuls incidents ayant entraîné une plainte formelle, sinon il y en aurait tout le temps"
+                    ],
+                    "rep": "En analysant collectivement les situations sensibles pour fiabiliser les pratiques sans stigmatisation"
+                }
+            ],
+            "Accueil": [
+                {
+                    "q": "6. [Accueil] Au guichet d'accueil, un usager mécontent de l'attente insulte l'agent et tape sur le comptoir. Quelle est la priorité immédiate ?",
+                    "options": [
+                        "Poursuivre l'enregistrement administratif en maintenant le dialogue calmement face à l'agression et attendre que la vague passe",
+                        "Sécuriser sa position, éviter l'escalade et tracer l'événement de violence",
+                        "Donner une information floue sur l'ordre de passage pour apaiser l'usager sur l'instant"
+                    ],
+                    "rep": "Sécuriser sa position, éviter l'escalade et tracer l'événement de violence"
+                },
+                {
+                    "q": "7. [Accueil] En première ligne face à l'impatience et à l'anxiété des familles, quel levier réduit le risque de tension au guichet ?",
+                    "options": [
+                        "Appeler les équipes soignantes à chaque demande, afin de montrer notre bonne volonté aux familles",
+                        "La promesse d'un délai de passage précis même si le flux est imprévisible",
+                        "Une information claire et transparente sur le tri par gravité et le lien rapide avec l'équipe soignante quand l'attente se prolonge"
+                    ],
+                    "rep": "Une information claire et transparente sur le tri par gravité et le lien rapide avec l'équipe soignante quand l'attente se prolonge"
+                },
+                {
+                    "q": "8. [Accueil] Si un usager tient des propos sexistes ou offensants au guichet, quelle posture adopter ?",
+                    "options": [
+                        "Subir en silence pour ne pas créer d'incident devant les autres personnes en attente",
+                        "Poser une limite claire, solliciter le soutien de l'équipe/sécurité si la personne persiste et déclarer l'incident",
+                        "Répondre par une provocation verbale et demander à l'agent de sécurité de gérer la personne"
+                    ],
+                    "rep": "Poser une limite claire, solliciter le soutien de l'équipe/sécurité si la personne persiste et déclarer l'incident"
+                },
+                {
+                    "q": "9. [Accueil] Après une altercation verbale ou une menace au guichet, quelle démarche soutient la Qualité de Vie et des Conditions de Travail (QVCT) de l'agent d'accueil ?",
+                    "options": [
+                        "Un temps de relais/soutien avec l'équipe ou l'encadrement, la déclaration de l'incident et l'accès à la médecine du travail si besoin",
+                        "Rester seul au poste sans relais pour « prouver » que la situation est maîtrisée",
+                        "Ne rien déclarer si l'usager est parti après avoir crié : c'est notre quotidien, il faut s'y faire"
+                    ],
+                    "rep": "Un temps de relais/soutien avec l'équipe ou l'encadrement, la déclaration de l'incident et l'accès à la médecine du travail si besoin"
+                },
+                {
+                    "q": "10. [Accueil] Comment l'agent d'accueil participe-t-il à l'évaluation et à l'amélioration de l'accueil aux urgences ?",
+                    "options": [
+                        "L'accueil n'est pas concerné par les démarches qualité des soins, puisque ce n'est pas une zone de soins à proprement parler",
+                        "En conservant pour soi les difficultés rencontrées au guichet",
+                        "En faisant remonter les motifs récurrents d'incompréhension, d'attente ou d'incivilité pour adapter l'organisation et l'information"
+                    ],
+                    "rep": "En faisant remonter les motifs récurrents d'incompréhension, d'attente ou d'incivilité pour adapter l'organisation et l'information"
+                }
+            ],
+            "Brancardier": [
+                {
+                    "q": "6. [Brancardier] Lors d'un transfert dans un couloir ou un ascenseur, un patient agité ou un accompagnant devient agressif. Quelle conduite est la plus adaptée ?",
+                    "options": [
+                        "Mettre le patient et soi-même en sécurité, appeler immédiatement l'équipe soignante ou la sécurité et signaler l'incident",
+                        "Se dépêcher dans les couloirs pour achever le brancardage, car la colère est souvent due aux délais de prise en charge et pas au brancardage en lui-même",
+                        "Retourner là d'où le patient vient pour demander une contention et de reprogrammer le brancardage plus tard"
+                    ],
+                    "rep": "Mettre le patient et soi-même en sécurité, appeler immédiatement l'équipe soignante ou la sécurité et signaler l'incident"
+                },
+                {
+                    "q": "7. [Brancardier] Qu'est-ce qui prévient le mieux l'usure physique et la fatigue lors des transferts répétés en période de forte activité ?",
+                    "options": [
+                        "La précipitation et la manipulation sans aide pour gagner quelques minutes sur chaque trajet",
+                        "L'utilisation systématique des aides à la manutention, le travail coordonné et le signalement des situations à risque",
+                        "Le silence sur les douleurs ou surcharges : c'est le métier, il faut s'y faire"
+                    ],
+                    "rep": "L'utilisation systématique des aides à la manutention, le travail coordonné et le signalement des situations à risque"
+                },
+                {
+                    "q": "8. [Brancardier] Si un brancardier est exposé à des remarques sexistes ou dégradantes lors de ses déplacements dans l'établissement, que doit-il faire ?",
+                    "options": [
+                        "Signaler les faits via les canaux prévus et s'appuyer sur l'encadrement/dispositifs de soutien sans minimiser",
+                        "Considérer que les déplacements en étages exposent inévitablement à ce type de propos sans recours",
+                        "Régler la situation uniquement de manière informelle sans en informer l'encadrement"
+                    ],
+                    "rep": "Signaler les faits via les canaux prévus et s'appuyer sur l'encadrement/dispositifs de soutien sans minimiser"
+                },
+                {
+                    "q": "9. [Brancardier] En cas de retard d'examen ou de lit d'aval qui cristallise l'agacement d'un accompagnant pendant le brancardage, quelle posture adopter ?",
+                    "options": [
+                        "Improviser une explication ou un pronostic pour calmer et rassurer l'accompagnant",
+                        "Entrer dans un débat sur le fonctionnement de l'hôpital pendant le transport : si on n'explique pas aux gens, ils ne peuvent pas savoir que l'hôpital bat de l'aile",
+                        "Rester factuel et apaisant, renvoyer vers l'équipe soignante pour les explications médicales/d'organisation et alerter si la tension monte"
+                    ],
+                    "rep": "Rester factuel et apaisant, renvoyer vers l'équipe soignante pour les explications médicales/d'organisation et alerter si la tension monte"
+                },
+                {
+                    "q": "10. [Brancardier] Comment le brancardier nourrit-il la culture d'évaluation et de sécurité du service ?",
+                    "options": [
+                        "En signalant les obstacles de circulation, pannes de matériel ou incidents de transport pour alimenter les actions d'amélioration",
+                        "En ne signalant que les pannes qui empêchent totalement de rouler, le reste sera fait par d'autres professionnels",
+                        "En estimant que le transport n'a pas de lien avec les démarches qualité : il ne s'agit pas d'un réel secteur de soins"
+                    ],
+                    "rep": "En signalant les obstacles de circulation, pannes de matériel ou incidents de transport pour alimenter les actions d'amélioration"
+                }
+            ],
+            "ASH": [
+                {
+                    "q": "6. [ASH] Lors du bio-nettoyage d'un box ou d'une zone d'attente, un patient ou un proche adopte une attitude menaçante ou verbale agressive. Quelle est la bonne réaction ?",
+                    "options": [
+                        "Se mettre en retrait en sécurité, solliciter l'équipe soignante ou la sécurité et déclarer l'incident",
+                        "Poursuivre le nettoyage en ignorant les menaces : ce n'est pas réellement contre l'agent, c'est une mauvaise gestion du stress",
+                        "Argumenter pour calmer la personne en lui expliquant que son discours n'est pas correct"
+                    ],
+                    "rep": "Se mettre en retrait en sécurité, solliciter l'équipe soignante ou la sécurité et déclarer l'incident"
+                },
+                {
+                    "q": "7. [ASH] En période d'afflux de patients et de rotations rapides des box, quel réflexe protège à la fois la santé de l'ASH et la sécurité infectieuse ?",
+                    "options": [
+                        "Sauter des étapes de désinfection ou retirer ses EPI pour aller plus vite entre deux passages",
+                        "Respecter les temps/protocoles de bio-nettoyage et les EPI adaptés, et alerter l'encadrement en cas de surcharge ou manque de matériel",
+                        "Ne rien signaler lorsque la cadence empêche d'appliquer les protocoles sereinement : c'est le quotidien"
+                    ],
+                    "rep": "Respecter les temps/protocoles de bio-nettoyage et les EPI adaptés, et alerter l'encadrement en cas de surcharge ou manque de matériel"
+                },
+                {
+                    "q": "8. [ASH] Face à des propos sexistes ou humiliants subis sur le terrain, quelle démarche correspond aux attendus HAS 2027 ?",
+                    "options": [
+                        "Utiliser le dispositif de signalement confidentiel et l'accompagnement prévus par l'établissement, avec le soutien de l'encadrement",
+                        "Accepter ces remarques comme une banalité du quotidien hospitalier",
+                        "Garder l'incident sous silence pour éviter de compliquer les relations de travail"
+                    ],
+                    "rep": "Utiliser le dispositif de signalement confidentiel et l'accompagnement prévus par l'établissement, avec le soutien de l'encadrement"
+                },
+                {
+                    "q": "9. [ASH] Après une situation violente ou choquante rencontrée lors d'une intervention en box, quelle suite est recommandée ?",
+                    "options": [
+                        "Poursuivre le reste du poste sans en parler ni le tracer",
+                        "Attendre plusieurs semaines pour voir si le stress s'estompe seul, et si ce n'est pas le cas en parler à l'encadrement",
+                        "Réaliser immédiatement un temps d'échange avec l'équipe ou l'encadrement, la déclaration de l'événement et le recours possible à la médecine du travail"
+                    ],
+                    "rep": "Réaliser immédiatement un temps d'échange avec l'équipe ou l'encadrement, la déclaration de l'événement et le recours possible à la médecine du travail"
+                },
+                {
+                    "q": "10. [ASH] Comment l'ASH contribue-t-il à l'évaluation continue de la qualité dans le service ?",
+                    "options": [
+                        "En signalant les écarts constatés (déchets mal triés, points de blocage, locaux) et en participant aux retours d'expérience de l'unité",
+                        "En laissant les non-conformités de locaux ou de tri sans remontée d'information",
+                        "En limitant son implication aux consignes ponctuelles données lors d'une visite"
+                    ],
+                    "rep": "En signalant les écarts constatés (déchets mal triés, points de blocage, locaux) et en participant aux retours d'expérience de l'unité"
+                }
+            ],
+            "Cadre": [
+                {
+                    "q": "6. [Cadre] Après une agression verbale ou physique d'un agent aux urgences, quelle séquence managériale répond le mieux aux exigences HAS ?",
+                    "options": [
+                        "Sécuriser l'agent et l'unité, apporter un soutien immédiat, orienter vers la santé au travail/dispositifs d'aide, tracer et analyser la situation",
+                        "Rappeler les procédures d'accueil aux agents et clore le dossier dès que le calme revient",
+                        "Attendre que l'agent demande formellement une réunion, apporter son soutien une fois celui-ci demandé, tracer et analyser la situation"
+                    ],
+                    "rep": "Sécuriser l'agent et l'unité, apporter un soutien immédiat, orienter vers la santé au travail/dispositifs d'aide, tracer et analyser la situation"
+                },
+                {
+                    "q": "7. [Cadre] Dans le cadre du référentiel HAS 2027 sur les violences sexistes et sexuelles (VSS) entre professionnels, quelle est la responsabilité clé du cadre ?",
+                    "options": [
+                        "Traiter systématiquement tout signalement de VSS et la régler par médiation agents/cadre/chef de service",
+                        "Accueillir la parole sans minimiser, protéger la personne, orienter vers le dispositif dédié confidentiel et distinguer ce circuit d'un conflit ordinaire",
+                        "Gérer l'enquête et le dossier en vase clos"
+                    ],
+                    "rep": "Accueillir la parole sans minimiser, protéger la personne, orienter vers le dispositif dédié confidentiel et distinguer ce circuit d'un conflit ordinaire"
+                },
+                {
+                    "q": "8. [Cadre] Face à des tensions répétées sur les flux et des signaux d'épuisement, quel levier de Qualité de Vie et des Conditions de Travail (QVCT) est le plus pertinent ?",
+                    "options": [
+                        "Demander aux équipes d'aller plus vite tout en maintenant le même niveau d'exigence sans réajustement organisationnel",
+                        "Ajuster les priorités et répartitions d'appui avec l'équipe, veiller aux pauses/rotations et remonter les tensions de charge à la gouvernance",
+                        "Noter les difficultés et travailler sur des ajustements à mettre en place à chaque semestre, une fois tous les éléments récupérés"
+                    ],
+                    "rep": "Ajuster les priorités et répartitions d'appui avec l'équipe, veiller aux pauses/rotations et remonter les tensions de charge à la gouvernance"
+                },
+                {
+                    "q": "9. [Cadre] Comment piloter l'évaluation des pratiques (EPP, audits flash, indicateurs) pour en faire un outil d'adhésion plutôt que de défiance ?",
+                    "options": [
+                        "Publier des indicateurs bruts sans contextualisation ni espace d'échange avec les professionnels",
+                        "Restituer les résultats avec l'équipe, analyser les causes de terrain et co-construire des actions réalistes suivies dans le temps",
+                        "Tenir les équipes au courant des résultats partiels au fur et à mesure pour maintenir un intérêt"
+                    ],
+                    "rep": "Restituer les résultats avec l'équipe, analyser les causes de terrain et co-construire des actions réalistes suivies dans le temps"
+                },
+                {
+                    "q": "10. [Cadre] Comment animer une RMM ou un CREX après un événement indésirable dans un esprit conforme à la culture juste HAS ?",
+                    "options": [
+                        "Centrer l'analyse sur les processus, l'organisation et les barrières de sécurité sans recherche de bouc émissaire ni blâme individuel",
+                        "Chercher en priorité qui a commis la faute afin de sanctionner l'erreur humaine",
+                        "Limiter la participation aux seuls cadres puis faire un récapitulatif à l'équipe ensuite"
+                    ],
+                    "rep": "Centrer l'analyse sur les processus, l'organisation et les barrières de sécurité sans recherche de bouc émissaire ni blâme individuel"
+                }
+            ]
         },
+                "fiches_reflexes": {
+            "Tronc Commun": {
+                "class": "reflexe-tc",
+                "points": [
+                    "Protection et signalement face aux violences : mettre l'agent à l'abri, poser un cadre clair, tracer l'incident et orienter vers le dispositif dédié (y compris pour les VSS, avec séparation encadrée et confidentialité).",
+                    "Santé au travail et QVCT : soutien immédiat après un événement éprouvant, régulation collective de la charge/des flux, pauses et orientation facilitée vers la médecine du travail.",
+                    "Culture juste et évaluation vivante : analyser les facteurs systémiques (CREX/RMM) sans blâme individuel injustifié, et utiliser les indicateurs ou audits comme des leviers concrets d'amélioration continue."
+                ]
+            },
+            "IDE": {
+                "class": "reflexe-ide",
+                "points": [
+                    "Sécurité et éthique face à l'agitation/agressivité : interrompre le soin si nécessaire, appeler du renfort/sécurité, tracer l'événement et vérifier/tracer toute mesure restrictive de liberté avec prescription médicale et réévaluation.",
+                    "Réaction aux VSS et soutien d'équipe : accueillir la parole sans minimiser, aider à sécuriser la situation et orienter vers les référents/canaux dédiés et l'encadrement.",
+                    "Gestion de la surcharge de zone : alerter tôt le binôme, le médecin ou le cadre pour reprioriser les actes critiques et préserver la traçabilité des surveillances.",
+                    "Amélioration continue en zone : exploiter les audits (douleur, identitovigilance) avec l'équipe pour lever les points de friction du quotidien."
+                ]
+            },
+            "Medecin": {
+                "class": "reflexe-medecin",
+                "points": [
+                    "Agitation aiguë et prescriptions : rechercher les causes médicales réversibles (hypoxie, hypoglycémie, douleur, confusion), formaliser une prescription écrite et datée et organiser la réévaluation.",
+                    "Prévention des violences et soutien : ne pas entrer dans l'escalade, sécuriser la zone avec l'équipe, soutenir le collègue ou l'interne visé et déclarer l'incident.",
+                    "Pilotage des flux et QVCT : faire des points courts et réguliers avec l'IDE et l'AS sur les zones pour hiérarchiser les priorités et alerter sur les tensions.",
+                    "Analyse constructive (RMM/CREX et indicateurs) : croiser les données ou écarts avec les réalités de poste pour dégager des actions organisationnelles mesurables."
+                ]
+            },
+            "AS": {
+                "class": "reflexe-as",
+                "points": [
+                    "Sécurité en box et lors des soins : reculer vers une zone sûre en cas d'agressivité, appeler du renfort/IDE, préserver l'intimité du patient et signaler l'incident.",
+                    "Prévention des TMS et fatigue : utiliser les aides techniques et travailler en coordination lors des mobilisations de patients agités ou opposants, sans forcer seul.",
+                    "Attitude face aux propos sexistes/déplacés : ne pas banaliser ni encaisser en silence, signaler via l'encadrement et rechercher du soutien.",
+                    "Surveillance et remontée terrain : signaler tout changement d'état du patient à l'IDE et partager les difficultés matérielles ou organisationnelles mineures et majeures."
+                ]
+            },
+            "ARM (Assistant/e de Régulation Médicale)": {
+                "class": "reflexe-arm",
+                "points": [
+                    "Gestion des appels agressifs ou malveillants : maintenir un cadre ferme, appliquer les procédures dédiées, passer le relais si besoin et tracer l'événement.",
+                    "Régulation sous afflux (QVCT) : signaler la saturation, ménager des micro-pauses structurées et sécuriser les transmissions avec le MRU sans sacrifier la qualification.",
+                    "Soutien après appel éprouvant : réaliser un court débriefing avec l'équipe/le MRU ou l'encadrement et mobiliser les dispositifs d'aide si besoin.",
+                    "VSS et culture CREX : utiliser les circuits confidentiels face aux comportements sexistes ou humiliants, et analyser collectivement les situations sensibles sans stigmatisation."
+                ]
+            },
+            "Accueil": {
+                "class": "reflexe-accueil",
+                "points": [
+                    "Sécurité au guichet : sécuriser sa position face à une agression verbale ou physique, éviter l'escalade et tracer l'événement de violence.",
+                    "Communication et prévention des tensions : informer clairement sur le tri par gravité et faire le lien avec l'équipe soignante lorsque l'attente s'allonge.",
+                    "Réponse aux propos sexistes/offensants : poser une limite claire, solliciter l'équipe/la sécurité si nécessaire et déclarer l'incident.",
+                    "Soutien QVCT et amélioration de l'accueil : prendre un relais/soutien avec l'équipe ou l'encadrement après un incident et remonter les motifs récurrents d'incompréhension ou d'attente."
+                ]
+            },
+            "Brancardier": {
+                "class": "reflexe-brancardier",
+                "points": [
+                    "Sécurité lors des transferts : mettre le patient et soi-même en sécurité en cas d'agitation ou d'agressivité dans les couloirs/ascenseurs, appeler de l'aide et signaler.",
+                    "Prévention de l'usure physique : utiliser systématiquement les aides à la manutention, travailler de façon coordonnée et signaler les situations à risque.",
+                    "Posture face aux remarques sexistes et à l'attente : signaler les propos sexistes via les canaux prévus et, lors des transports, rester factuel et renvoyer vers l'équipe soignante pour les explications médicales/d'organisation.",
+                    "Remontée des obstacles de circulation : signaler pannes, encombrements ou incidents de transport pour nourrir l'amélioration continue du service."
+                ]
+            },
+            "ASH": {
+                "class": "reflexe-ash",
+                "points": [
+                    "Sécurité en zone et respect des protocoles : se mettre en retrait en sécurité face à une menace, et maintenir les protocoles de bio-nettoyage et les EPI même en période de rotation rapide.",
+                    "Réaction aux propos sexistes/humiliants : mobiliser le dispositif de signalement confidentiel et l'accompagnement prévus avec l'appui de l'encadrement.",
+                    "Suites après situation choquante : faire un temps d'échange rapide avec l'équipe ou l'encadrement, déclarer l'événement et recourir à la médecine du travail si besoin.",
+                    "Qualité des locaux et du tri : signaler les écarts observés (déchets, encombrements, locaux) et participer aux retours d'expérience."
+                ]
+            },
+            "Cadre": {
+                "class": "reflexe-cadre",
+                "points": [
+                    "Réponse managériale aux violences : sécuriser l'agent et l'unité, apporter un soutien immédiat, orienter vers la santé au travail/dispositifs d'aide, tracer et analyser.",
+                    "Traitement des VSS : accueillir la parole sans minimiser, protéger la personne, orienter vers le dispositif confidentiel dédié et distinguer ce circuit d'un conflit ordinaire.",
+                    "Pilotage QVCT et charge de travail : ajuster les priorités et répartitions d'appui avec l'équipe, veiller aux pauses/rotations et alerter la gouvernance sur les tensions de flux.",
+                    "Évaluation et culture juste : restituer les audits/indicateurs avec l'équipe pour co-construire des actions réalistes, et animer RMM/CREX sur l'organisation et les barrières sans recherche de bouc émissaire."
+                ]
+            }
+        }
+    },
     {
         "id": 7,
         "titre": "Semaine 7 - Coordination Ville-Hôpital, Pertinence des Soins & Orientations",
