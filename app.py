@@ -3480,8 +3480,8 @@ SESSIONS = [
     {
         "id": 7,
         "titre": "Semaine 7 - Coordination Ville-Hôpital, Pertinence des Soins & Orientations",
-        "date_debut": datetime.date(2026, 12, 7),
-        "date_fin": datetime.date(2026, 12, 13),
+        "date_debut": datetime.date(2027, 01, 4),
+        "date_fin": datetime.date(2027, 01, 10),
         "tronc_commun": [],
         "metiers": {},
         "fiches_reflexes": {}
@@ -3489,8 +3489,8 @@ SESSIONS = [
     {
         "id": 8,
         "titre": "Semaine 8 - Éthique Clinique, Transparence & Mesures Restrictives",
-        "date_debut": datetime.date(2026, 12, 14),
-        "date_fin": datetime.date(2026, 12, 20),
+        "date_debut": datetime.date(2027, 01, 11),
+        "date_fin": datetime.date(2027, 01, 17),
         "tronc_commun": [],
         "metiers": {},
         "fiches_reflexes": {}
